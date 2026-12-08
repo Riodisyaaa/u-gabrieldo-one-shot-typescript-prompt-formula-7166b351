@@ -1,0 +1,1 @@
+{"description":"Writes a reusable one-shot TypeScript prompt formula to /output/entry.txt","license":"MIT","main":"main.ts","name":"ts-prompt-formula-entry","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
